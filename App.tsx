@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import SalesPage from './components/SalesPage';
-import StickyCTA from './components/StickyCTA';
 import CheckoutFlow from './components/CheckoutFlow';
+import SocialProofPopup from './components/SocialProofPopup';
 
 export default function App() {
   const [isCheckoutOpen, setIsCheckoutOpen] = useState(false);
@@ -27,7 +27,7 @@ export default function App() {
       </div>
       
       <SalesPage onCtaClick={openCheckout} />
-      <StickyCTA onCtaClick={openCheckout} />
+      <SocialProofPopup />
       
       <CheckoutFlow isOpen={isCheckoutOpen} onClose={closeCheckout} />
     </div>
