@@ -57,10 +57,7 @@ const CheckoutFlow: React.FC<CheckoutFlowProps> = ({ isOpen, onClose }) => {
   };
 
   const handleFinalClick = () => {
-    // Here you would typically redirect to the actual payment gateway
-    // passing the parameters via URL or keeping them in a global store.
-    // For this demo, we'll just alert.
-    alert(`Redirecionando para o checkout com a fórmula de ${petName}...`);
+    window.location.href = "https://go.perfectpay.com.br/PPU38CQ5O3F";
   };
 
   if (!isOpen) return null;
