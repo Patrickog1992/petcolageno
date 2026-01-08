@@ -14,11 +14,16 @@ export default function App() {
 
   const openCheckout = () => {
     setIsCheckoutOpen(true);
+    window.scrollTo(0, 0);
   };
 
   const closeCheckout = () => {
     setIsCheckoutOpen(false);
   };
+
+  if (isCheckoutOpen) {
+    return <CheckoutFlow isOpen={true} onClose={closeCheckout} />;
+  }
 
   return (
     <div className="min-h-screen bg-white text-slate-900 font-['Poppins']">
@@ -28,8 +33,6 @@ export default function App() {
       
       <SalesPage onCtaClick={openCheckout} />
       <SocialProofPopup />
-      
-      <CheckoutFlow isOpen={isCheckoutOpen} onClose={closeCheckout} />
     </div>
   );
 }

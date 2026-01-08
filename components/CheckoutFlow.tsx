@@ -63,8 +63,8 @@ const CheckoutFlow: React.FC<CheckoutFlowProps> = ({ isOpen, onClose }) => {
   if (!isOpen) return null;
 
   return (
-    <div className="fixed inset-0 z-[100] bg-slate-900/95 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
-      <div className="bg-white rounded-2xl shadow-2xl w-full max-w-lg overflow-hidden relative min-h-[500px] flex flex-col">
+    <div className="min-h-screen w-full bg-slate-50 text-slate-900 font-['Poppins'] flex items-center justify-center p-4">
+      <div className="bg-white rounded-2xl shadow-xl w-full max-w-lg overflow-hidden relative min-h-[500px] flex flex-col">
         
         {/* Close Button */}
         <button 
